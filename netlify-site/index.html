@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="PSL Translator — an offline Android application for recognizing selected Pakistani Sign Language gestures in real time.">
+<title>PSL Translator | Pakistani Sign Language Recognition</title>
+<style>
+:root{--bg:#071321;--panel:#102238;--line:#23415b;--text:#eef7ff;--muted:#a9bfd1;--cyan:#63e6df;--blue:#6ba8ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#153c55 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit}.wrap{width:min(1080px,92%);margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0}.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--cyan)}.nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:14px}
+.hero{padding:90px 0 76px;max-width:850px}.eyebrow{color:var(--cyan);font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:12px}.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.04;margin:18px 0}.hero h1 span{color:var(--cyan)}.lead{color:var(--muted);font-size:19px;max-width:700px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:750;background:var(--cyan);color:#05202b}.btn.alt{background:transparent;color:var(--text);border:1px solid var(--line)}
+section{padding:52px 0}.section-title{font-size:30px;margin:0 0 12px}.sub{color:var(--muted);max-width:720px;margin:0 0 26px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.card{background:linear-gradient(145deg,#10263b,#0b1b2b);border:1px solid var(--line);border-radius:16px;padding:22px}.card h3{margin:6px 0 8px}.card p{color:var(--muted);margin:0}.tag{display:inline-block;color:var(--cyan);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.flow span{background:var(--panel);border:1px solid var(--line);padding:10px 13px;border-radius:9px;color:#d9edfa}.flow b{color:var(--cyan)}
+.notice{border-left:3px solid var(--cyan);padding:14px 18px;background:#0d2031;color:var(--muted);border-radius:0 10px 10px 0}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
+@media(max-width:600px){.nav a{margin-left:10px}.hero{padding:60px 0 45px}.nav .links{display:flex;flex-wrap:wrap;justify-content:flex-end}}
+</style>
+</head>
+<body>
+<header class="wrap nav"><div class="brand">PSL <span>TRANSLATOR</span></div><div class="links"><a href="#about">About</a><a href="#technology">Technology</a><a href="#download">Download</a></div></header>
+<main>
+<div class="wrap hero">
+<div class="eyebrow">Final Year Project · Android · On-device AI</div>
+<h1>Making communication <span>more accessible.</span></h1>
+<p class="lead">PSL Translator is an Android application that recognizes selected Pakistani Sign Language (PSL) hand gestures in real time and converts recognized signs into text.</p>
+<div class="actions"><a class="btn" href="https://github.com/Mawra-Janjua/PSLTranslatorApp/releases/download/v1.0.0/app-release.apk">Download Android APK</a><a class="btn alt" href="https://github.com/Mawra-Janjua/PSLTranslatorApp">View source code on GitHub</a></div>
+</div>
+<div class="wrap">
+<section id="about"><div class="eyebrow">Project overview</div><h2 class="section-title">A mobile-first sign recognition solution</h2><p class="sub">The app uses the device camera to capture hand gestures, detects hand landmarks, and runs a lightweight machine-learning model directly on the Android device. Recognition is designed to work offline after installation.</p>
+<div class="grid">
+<article class="card"><div class="tag">01 · Input</div><h3>Camera-based gestures</h3><p>Uses the Android camera to capture hand movements for recognition.</p></article>
+<article class="card"><div class="tag">02 · Vision</div><h3>Hand landmark detection</h3><p>MediaPipe detects hand landmarks that are used by the recognition pipeline.</p></article>
+<article class="card"><div class="tag">03 · AI</div><h3>On-device inference</h3><p>TensorFlow Lite runs the trained model locally on the phone.</p></article>
+<article class="card"><div class="tag">04 · Output</div><h3>Text output</h3><p>The app displays the text label for a recognized supported sign.</p></article>
+</div></section>
+<section id="technology"><div class="eyebrow">Under the hood</div><h2 class="section-title">Technology stack</h2><p class="sub">The project combines Android development with computer vision and lightweight machine learning.</p>
+<div class="grid">
+<div class="card"><h3>Android development</h3><p>Kotlin · Jetpack Compose · Android Studio</p></div>
+<div class="card"><h3>Machine learning</h3><p>TensorFlow · TensorFlow Lite · NumPy</p></div>
+<div class="card"><h3>Computer vision</h3><p>MediaPipe · OpenCV</p></div>
+<div class="card"><h3>Development language</h3><p>Python · Kotlin</p></div>
+</div></section>
+<section><div class="eyebrow">Recognition pipeline</div><h2 class="section-title">How it works</h2><div class="flow"><span>Camera input</span><b>→</b><span>MediaPipe landmarks</span><b>→</b><span>TensorFlow Lite model</span><b>→</b><span>Predicted sign</span><b>→</b><span>Text output</span></div></section>
+<section><div class="eyebrow">Current scope</div><h2 class="section-title">Supported signs</h2><p class="sub">The current project README lists these 12 supported labels.</p><div class="grid">
+<div class="card"><h3>Assalamualaikum</h3></div><div class="card"><h3>Cousin</h3></div><div class="card"><h3>Fail</h3></div><div class="card"><h3>Fan</h3></div><div class="card"><h3>Grapes</h3></div><div class="card"><h3>Lahore</h3></div><div class="card"><h3>Mother</h3></div><div class="card"><h3>Multan</h3></div><div class="card"><h3>Orange</h3></div><div class="card"><h3>Sleep</h3></div><div class="card"><h3>Tea</h3></div><div class="card"><h3>Water</h3></div>
+</div></section>
+<section><div class="eyebrow">Transparency</div><h2 class="section-title">Current limitations</h2><div class="notice">The current version supports a limited set of signs. Recognition may be affected by lighting conditions, camera quality, and variations in how gestures are performed. The project is an academic prototype, not a complete translation system for all PSL communication.</div></section>
+<section id="download"><div class="eyebrow">Try the project</div><h2 class="section-title">Explore PSL Translator</h2><p class="sub">Download the Android release or review the complete source code and project documentation.</p><div class="actions"><a class="btn" href="https://github.com/Mawra-Janjua/PSLTranslatorApp/releases/download/v1.0.0/app-release.apk">Download APK</a><a class="btn alt" href="https://github.com/Mawra-Janjua/PSLTranslatorApp/releases/tag/v1.0.0">View release details</a><a class="btn alt" href="https://github.com/Mawra-Janjua/PSLTranslatorApp">GitHub repository</a></div></section>
+</div>
+</main>
+<footer><div class="wrap">PSL Translator · Academic Final Year Project · Built with Kotlin, MediaPipe and TensorFlow Lite.</div></footer>
+</body></html>
